@@ -14,7 +14,9 @@ export default function HeroSection() {
 
         <RavenXLogo />
 
-        <h1 className="rx-hero-tagline">{ravenxMeta.tagline}</h1>
+        <h1 className="rx-sr-only">
+          RAVENX 2026 — {ravenxMeta.tagline}
+        </h1>
 
         <p className="rx-hero-desc">
           An 8.5-hour all-girls hackathon uniting 135 innovators across 42 shortlisted teams.

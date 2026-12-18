@@ -1,4 +1,11 @@
-import { CalendarDays, CheckCircle2, Compass, MapPin, ShieldCheck, Users } from "lucide-react";
+import {
+  CalendarDays,
+  CheckCircle2,
+  MapPin,
+  ShieldCheck,
+  Sparkles,
+  Users,
+} from "lucide-react";
 import { ravenxMeta, ravenxStats } from "../data/ravenxData";
 
 export default function AboutSection() {
@@ -11,7 +18,7 @@ export default function AboutSection() {
             Where Women Turn Ideas <span>Into Innovation</span>
           </h2>
           <p className="rx-lead">
-            An all-girls hackathon by Hack4Tech Club, GLA University — built for fearless collaboration.
+            An 8.5-hour all-girls hackathon by Hack4Tech Club, GLA University.
           </p>
         </div>
 
@@ -30,66 +37,69 @@ export default function AboutSection() {
           ))}
         </div>
 
-        <div className="rx-about-grid">
-          <article className="rx-panel-card rx-emblem-card" data-reveal="">
-            <div className="rx-crest-ring" aria-hidden="true">
-              <Compass size={32} />
+        <div className="rx-overview-bento">
+          <article className="rx-panel-card rx-overview-story" data-reveal="">
+            <div className="rx-overview-pill">
+              <Sparkles size={13} aria-hidden="true" />
+              <span>ALL-GIRLS HACKATHON · 8.5 HOURS</span>
             </div>
-            <h3>Nevermore Society</h3>
-            <p className="rx-emblem-quote">&ldquo;{ravenxMeta.mainTakeaway}&rdquo;</p>
-          </article>
 
-          <article
-            className="rx-panel-card rx-story-card"
-            data-reveal=""
-            style={{ "--reveal-delay": "80ms" }}
-          >
-            <h3>The Programme</h3>
+            <h3>Built for Fearless Collaboration</h3>
             <p>
-              From 9:00 AM entry at Academic Block 11 (CSED) to the 5:30 PM finale, 42 shortlisted
-              teams built solutions across AI &amp; ML, Cybersecurity, Cloud, and Web Development.
+              42 shortlisted teams from 257 registrations built prototypes at Block 11
+              (CSED) across AI/ML, Cybersecurity, Cloud, and Web.
             </p>
+
             <blockquote className="rx-pull-quote">
-              &ldquo;A celebration of young women building confidence and finding their place in innovation.&rdquo;
+              &ldquo;{ravenxMeta.mainTakeaway}&rdquo;
             </blockquote>
           </article>
 
           <article
-            className="rx-panel-card rx-blueprint-card"
+            className="rx-panel-card rx-overview-details"
             data-reveal=""
-            style={{ "--reveal-delay": "160ms" }}
+            style={{ "--reveal-delay": "90ms" }}
           >
-            <h3>Key Details</h3>
+            <div className="rx-details-head">
+              <h3>Event Snapshot</h3>
+              <span>26 NOV 2026</span>
+            </div>
+
             <ul className="rx-fact-list">
               <li className="rx-fact-item">
-                <CalendarDays size={16} aria-hidden="true" />
-                <span>
-                  <strong>Date:</strong> {ravenxMeta.date}
-                </span>
+                <CalendarDays size={14} aria-hidden="true" />
+                <div>
+                  <span className="rx-fact-key">Schedule</span>
+                  <strong>26 Nov · 9:00 AM – 5:30 PM</strong>
+                </div>
               </li>
               <li className="rx-fact-item">
-                <MapPin size={16} aria-hidden="true" />
-                <span>
-                  <strong>Venues:</strong> {ravenxMeta.venue}
-                </span>
+                <Users size={14} aria-hidden="true" />
+                <div>
+                  <span className="rx-fact-key">Format</span>
+                  <strong>{ravenxMeta.teamSize} · 42 Teams</strong>
+                </div>
               </li>
               <li className="rx-fact-item">
-                <Users size={16} aria-hidden="true" />
-                <span>
-                  <strong>Format:</strong> {ravenxMeta.teamSize}
-                </span>
+                <ShieldCheck size={14} aria-hidden="true" />
+                <div>
+                  <span className="rx-fact-key">Portal</span>
+                  <strong>{ravenxMeta.platform} · ₹99 / person</strong>
+                </div>
               </li>
               <li className="rx-fact-item">
-                <ShieldCheck size={16} aria-hidden="true" />
-                <span>
-                  <strong>Portal:</strong> {ravenxMeta.platform} · {ravenxMeta.feeNote}
-                </span>
+                <CheckCircle2 size={14} aria-hidden="true" />
+                <div>
+                  <span className="rx-fact-key">Mentors</span>
+                  <strong>Dr. Praveen Mittal &amp; Dr. Shobhit Sachan</strong>
+                </div>
               </li>
-              <li className="rx-fact-item">
-                <CheckCircle2 size={16} aria-hidden="true" />
-                <span>
-                  <strong>Mentors:</strong> Dr. Praveen Mittal &amp; Dr. Shobhit Sachan
-                </span>
+              <li className="rx-fact-item is-wide">
+                <MapPin size={14} aria-hidden="true" />
+                <div>
+                  <span className="rx-fact-key">Venue</span>
+                  <strong>Block 11 (CSED) · Udyamee Chaupal · Aarambh</strong>
+                </div>
               </li>
             </ul>
           </article>

@@ -6,7 +6,6 @@ import { scrollToTarget } from "../js/smoothScroll";
 const NAV_LINKS = [
   { id: "about", label: "About" },
   { id: "domains", label: "Domains" },
-  { id: "archives", label: "Black Book" },
   { id: "timeline", label: "Timeline" },
   { id: "winners", label: "Winners" },
   { id: "standings", label: "Scores" },
@@ -55,11 +54,12 @@ export default function Navbar() {
           className="rx-brand"
           onClick={(e) => handleNavClick(e, "home")}
         >
-          <span className="rx-brand-gem" aria-hidden="true">
-            ✦
-          </span>
-          <span className="rx-brand-name">RAVENX</span>
-          <span className="rx-brand-tag">2026</span>
+          <img
+            src="/images/ravenx-logo.png"
+            alt="RAVENX — Her Power. Her Code. Her Future."
+            className="rx-brand-logo"
+            draggable="false"
+          />
         </a>
 
         <div className="rx-nav-links">

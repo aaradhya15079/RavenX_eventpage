@@ -19,7 +19,7 @@ export default function WinnersSection() {
           {ravenxWinners.map((winner, idx) => (
             <article
               key={winner.team}
-              className={`rx-winner-card ${idx === 0 ? "is-champion" : ""}`}
+              className="rx-winner-card"
               data-reveal=""
               style={{ "--reveal-delay": `${idx * 80}ms` }}
             >

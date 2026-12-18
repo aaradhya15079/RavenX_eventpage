@@ -51,34 +51,38 @@ export const ravenxPillars = [
 export const ravenxDomains = [
   {
     number: "01",
-    spell: "I. NIGHTSHADE",
+    tag: "TRACK 01 · INTELLIGENCE",
     title: "AI & ML",
     summary: "Intelligent automation & predictive models.",
-    description: "Data-driven systems and smart machine learning workflows.",
+    description:
+      "Design data-driven systems, smart classifiers, and applied machine learning workflows solving real-world problems.",
     footer: "INTELLIGENCE",
   },
   {
     number: "02",
-    spell: "II. OBSIDIAN SHIELD",
+    tag: "TRACK 02 · SECURITY",
     title: "Cybersecurity",
     summary: "Digital defence & vulnerability analysis.",
-    description: "Resilient architectures protecting systems, identity, and data.",
+    description:
+      "Build resilient security tooling and threat-detection architectures protecting systems, identity, and user data.",
     footer: "SECURITY",
   },
   {
     number: "03",
-    spell: "III. RAVEN FLIGHT",
+    tag: "TRACK 03 · CLOUD INFRA",
     title: "Cloud Computing",
     summary: "Scalable, resilient cloud solutions.",
-    description: "Modern cloud-native backends built for high availability.",
+    description:
+      "Architect modern cloud-native services, automated deployments, and distributed backends built for high availability.",
     footer: "CLOUD INFRA",
   },
   {
     number: "04",
-    spell: "IV. OPHELIA WEAVE",
+    tag: "TRACK 04 · WEB CRAFT",
     title: "Web Development",
     summary: "Interactive full-stack web experiences.",
-    description: "Fast, accessible digital products crafted for real users.",
+    description:
+      "Craft fast, accessible full-stack digital products with thoughtful UI engineering and seamless user journeys.",
     footer: "WEB CRAFT",
   },
 ];
@@ -248,28 +252,71 @@ export const ravenxTeamScores = [
   { name: "SkyLine", score: 36 },
 ];
 
-export const ravenxSponsors = [
-  { id: 1, name: "Unstop", role: "Powered By", category: "flagship", offering: "Hackathon & internship platform" },
-  { id: 2, name: "n8n", role: "Title Sponsor", category: "flagship", offering: "Workflow automation & credits" },
-  { id: 3, name: "Campnnect", role: "Sponsor", category: "flagship", offering: "Campus networking & live session" },
-  { id: 4, name: "Let's Cook", role: "Community Partner", category: "flagship", offering: "GLA student community partner" },
-  { id: 5, name: "Lovable", role: "Sponsor", category: "tools", offering: "AI app builder credits for all" },
-  { id: 6, name: "XYZ Domain", role: "Sponsor", category: "tools", offering: ".xyz domain credits for all" },
-  { id: 7, name: "JetBrains", role: "Sponsor", category: "tools", offering: "Intelligent IDEs & dev tools" },
-  { id: 8, name: "Render", role: "Sponsor", category: "tools", offering: "Cloud hosting & deployment" },
-  { id: 9, name: "Navan AI", role: "Sponsor", category: "tools", offering: "AI multi-agent framework" },
-  { id: 10, name: "Saaragh", role: "Sponsor", category: "tools", offering: "AI-driven software solutions" },
-  { id: 11, name: "Master Dev", role: "Sponsor", category: "learning", offering: "6-month web courses for winners" },
-  { id: 12, name: "Altered Security", role: "Sponsor", category: "learning", offering: "Identity & AD security training" },
-  { id: 13, name: "Code Crafters", role: "Sponsor", category: "learning", offering: "Project-based coding practice" },
-  { id: 14, name: "Scrimba", role: "Sponsor", category: "learning", offering: "Interactive browser coding lessons" },
-  { id: 15, name: "SYBGEN", role: "Sponsor", category: "career", offering: "5 exam vouchers worth ₹5,000 each" },
-  { id: 16, name: "Dakh Edu Solutions", role: "Sponsor", category: "career", offering: "12 internship opportunities" },
-  { id: 17, name: "Interview Buddy", role: "Sponsor", category: "career", offering: "Industry mock interviews" },
-  { id: 18, name: "Interview Cake", role: "Sponsor", category: "career", offering: "Technical interview prep" },
-  { id: 19, name: "Give My Certificate", role: "Sponsor", category: "career", offering: "Verified digital certificates" },
-  { id: 20, name: "CarryKaro", role: "Sponsor", category: "career", offering: "Eco-friendly packaging bags" },
-];
+export const ravenxSponsorTiers = {
+  mainSponsor: {
+    name: "Unstop",
+    logo: "/images/sponsors/unstop.png",
+    bg: "#ffffff",
+  },
+  titleSponsor: {
+    name: "n8n",
+    logo: "/images/sponsors/n8n.png",
+    bg: "#f8f8f8",
+  },
+  communityPartner: {
+    name: "Let's Cook",
+    logo: "/images/sponsors/lets-cook.png",
+    bg: "#ffffff",
+  },
+  sponsors: [
+    { id: "campnnect", name: "Campnnect", logo: "/images/sponsors/campnnect.png", bg: "#fafcf9" },
+    { id: "lovable", name: "Lovable", logo: "/images/sponsors/lovable.png", bg: "#f8f8f8" },
+    { id: "xyz", name: "XYZ Domain", logo: "/images/sponsors/xyz.png", bg: "#ffffff" },
+    { id: "jetbrains", name: "JetBrains", logo: "/images/sponsors/jetbrains.png", bg: "#000000" },
+    { id: "render", name: "Render", logo: "/images/sponsors/render.png", bg: "#f6f8f9" },
+    { id: "navan-ai", name: "Navan AI", logo: "/images/sponsors/navan-ai.png", bg: "#feffff" },
+    { id: "saaragh", name: "Saaragh", logo: "/images/sponsors/saaragh.png", bg: "#ffffff" },
+    {
+      id: "master-dev",
+      name: "Master Dev",
+      logo: "/images/sponsors/master-dev.png",
+      bg: "linear-gradient(90deg, #090a0a 0%, #383b3c 100%)",
+    },
+    {
+      id: "altered-security",
+      name: "Altered Security",
+      logo: "/images/sponsors/altered-security.png",
+      bg: "#ffffff",
+    },
+    {
+      id: "code-crafters",
+      name: "Code Crafters",
+      logo: "/images/sponsors/code-crafters.png",
+      bg: "#061013",
+    },
+    { id: "scrimba", name: "Scrimba", logo: "/images/sponsors/scrimba.png", bg: "#f4f5f6" },
+    { id: "dakh", name: "Dakh Edu Solutions", logo: "/images/sponsors/dakh.png", bg: "#ededec" },
+    {
+      id: "interview-buddy",
+      name: "Interview Buddy",
+      logo: "/images/sponsors/interview-buddy.png",
+      bg: "#ffffff",
+    },
+    {
+      id: "give-my-certificate",
+      name: "Give My Certificate",
+      logo: "/images/sponsors/give-my-certificate.png",
+      bg: "#ffffff",
+    },
+    { id: "carrykaro", name: "CarryKaro", logo: "/images/sponsors/carrykaro.png", bg: "#faf6f1" },
+    {
+      id: "interview-cake",
+      name: "Interview Cake",
+      logo: "/images/sponsors/interview-cake.png",
+      bg: "#5bc0de",
+    },
+  ],
+};
 
 export const ravenxGalleryItems = [
   {
@@ -367,7 +414,7 @@ export const ravenxScenes = [
   "/images/ravenx-about-bg.png",
   "/images/ravenx-pillars-bg.png",
   "/images/ravenx-experience-bg.png",
-  "/images/ravenx-investigation-bg.png",
+  "/images/ravenx-timeline-bg.jpg",
   "/images/ravenx-hero-bg.png",
   "/images/ravenx-pillars-bg.png",
   "/images/ravenx-about-bg.png",

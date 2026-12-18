@@ -1,72 +1,94 @@
-import { useState } from "react";
-import { ravenxSponsors } from "../data/ravenxData";
-
-const FILTERS = [
-  { key: "all", label: "All (20)" },
-  { key: "flagship", label: "Flagship" },
-  { key: "tools", label: "Tools & AI" },
-  { key: "learning", label: "Learning" },
-  { key: "career", label: "Vouchers & Career" },
-];
+import { ravenxSponsorTiers } from "../data/ravenxData";
 
 export default function SponsorsSection() {
-  const [filter, setFilter] = useState("all");
-
-  const visibleSponsors =
-    filter === "all"
-      ? ravenxSponsors
-      : ravenxSponsors.filter((item) => item.category === filter);
+  const { mainSponsor, titleSponsor, communityPartner, sponsors } =
+    ravenxSponsorTiers;
 
   return (
     <section id="sponsors" className="rx-section" data-scene="6">
       <div className="rx-container">
         <div className="rx-section-head" data-reveal="">
-          <span className="rx-eyebrow">✦ CHAPTER 06 · 20 SPONSORS &amp; PARTNERS ✦</span>
+          <span className="rx-eyebrow">✦ CHAPTER 06 · SPONSORS &amp; PARTNERS ✦</span>
           <h2 className="rx-title">
-            Industry <span>Allies</span>
+            Backed by <span>Allies</span>
           </h2>
-          <p className="rx-lead">
-            Powered by Unstop · Title Sponsor n8n · Backed by 20 tech &amp; campus partners.
-          </p>
         </div>
 
-        <div className="rx-sponsor-filters" role="tablist" aria-label="Filter sponsors by category">
-          {FILTERS.map((item) => (
-            <button
-              key={item.key}
-              type="button"
-              role="tab"
-              aria-selected={filter === item.key}
-              className={`rx-filter-btn ${filter === item.key ? "is-active" : ""}`}
-              onClick={() => setFilter(item.key)}
+        <div className="rx-sponsor-tiers">
+          {/* Main Sponsor */}
+          <div className="rx-tier-block" data-reveal="">
+            <span className="rx-tier-label">Main Sponsor</span>
+            <div
+              className="rx-tier-logo-card is-main"
+              style={{ background: mainSponsor.bg }}
             >
-              {item.label}
-            </button>
-          ))}
+              <img src={mainSponsor.logo} alt={mainSponsor.name} />
+            </div>
+          </div>
+
+          {/* Title Sponsor */}
+          <div
+            className="rx-tier-block"
+            data-reveal=""
+            style={{ "--reveal-delay": "60ms" }}
+          >
+            <span className="rx-tier-label">Title Sponsor</span>
+            <div
+              className="rx-tier-logo-card is-title"
+              style={{ background: titleSponsor.bg }}
+            >
+              <img src={titleSponsor.logo} alt={titleSponsor.name} />
+            </div>
+          </div>
+
+          {/* Community Partner */}
+          <div
+            className="rx-tier-block"
+            data-reveal=""
+            style={{ "--reveal-delay": "120ms" }}
+          >
+            <span className="rx-tier-label">Community Partner</span>
+            <div
+              className="rx-tier-logo-card is-community"
+              style={{ background: communityPartner.bg }}
+            >
+              <img src={communityPartner.logo} alt={communityPartner.name} />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Right-to-Left Sponsors Marquee */}
+      <div className="rx-sponsors-marquee-wrap" data-reveal="">
+        <div className="rx-container">
+          <span className="rx-tier-label rx-marquee-label">Sponsors</span>
         </div>
 
-        <div className="rx-sponsors-grid">
-          {visibleSponsors.map((sponsor) => {
-            const isFeatured =
-              sponsor.role === "Powered By" ||
-              sponsor.role === "Title Sponsor" ||
-              sponsor.role === "Community Partner";
-
-            return (
-              <article
-                key={sponsor.id}
-                className={`rx-sponsor-card ${isFeatured ? "is-featured" : ""}`}
-              >
-                <div>
-                  <span className="rx-sponsor-role">
-                    #{String(sponsor.id).padStart(2, "0")} · {sponsor.role}
-                  </span>
-                  <h3>{sponsor.name}</h3>
+        <div className="rx-marquee" aria-label="Event Sponsors">
+          <div className="rx-marquee-track">
+            <div className="rx-marquee-group">
+              {sponsors.map((sponsor) => (
+                <div
+                  key={sponsor.id}
+                  className="rx-marquee-card"
+                  style={{ background: sponsor.bg }}
+                >
+                  <img src={sponsor.logo} alt={sponsor.name} />
                 </div>
-                <p>{sponsor.offering}</p>
-              </article>
-            );
-          })}
+              ))}
+            </div>
+            <div className="rx-marquee-group" aria-hidden="true">
+              {sponsors.map((sponsor) => (
+                <div
+                  key={`${sponsor.id}-dup`}
+                  className="rx-marquee-card"
+                  style={{ background: sponsor.bg }}
+                >
+                  <img src={sponsor.logo} alt="" />
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>

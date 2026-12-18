@@ -134,13 +134,10 @@ export default function PressAndGallerySection() {
               type="button"
               className="rx-gallery-card"
               onClick={() => openById(item.id)}
+              aria-label={`View ${item.title}`}
             >
               <div className="rx-gallery-thumb">
                 <img src={item.src} alt={item.title} decoding="async" />
-              </div>
-              <div className="rx-gallery-meta">
-                <span className="rx-gallery-tag">{item.tag}</span>
-                <h4>{item.title}</h4>
               </div>
             </button>
           ))}

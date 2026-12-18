@@ -6,7 +6,6 @@ import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import AboutSection from "./components/AboutSection";
 import PillarsAndDomains from "./components/PillarsAndDomains";
-import BlackBookAndDossier from "./components/BlackBookAndDossier";
 import TimelineSection from "./components/TimelineSection";
 import WinnersSection from "./components/WinnersSection";
 import LeaderboardSection from "./components/LeaderboardSection";
@@ -80,8 +79,6 @@ export default function App() {
         <AboutSection />
         <OrnamentalDivider />
         <PillarsAndDomains />
-        <OrnamentalDivider />
-        <BlackBookAndDossier />
         <OrnamentalDivider />
         <TimelineSection />
         <OrnamentalDivider />
