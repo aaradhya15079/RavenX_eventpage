@@ -10,7 +10,7 @@ import { ravenxMeta, ravenxStats } from "../data/ravenxData";
 
 export default function AboutSection() {
   return (
-    <section id="about" className="rx-section" data-scene="1">
+    <section id="about" className="rx-section" data-scene="2">
       <div className="rx-container">
         <div className="rx-section-head" data-reveal="">
           <span className="rx-eyebrow">✦ CHAPTER 01 · EVENT OVERVIEW ✦</span>
@@ -18,7 +18,7 @@ export default function AboutSection() {
             Where Women Turn Ideas <span>Into Innovation</span>
           </h2>
           <p className="rx-lead">
-            An 8.5-hour all-girls hackathon by Hack4Tech Club, GLA University.
+            For the first time ever, GLA University witnessed an all-girls hackathon—brought to life by Hack4Tech Club.
           </p>
         </div>
 
@@ -41,7 +41,7 @@ export default function AboutSection() {
           <article className="rx-panel-card rx-overview-story" data-reveal="">
             <div className="rx-overview-pill">
               <Sparkles size={13} aria-hidden="true" />
-              <span>ALL-GIRLS HACKATHON · 8.5 HOURS</span>
+              <span>HACK4TECH · GLA UNIVERSITY</span>
             </div>
 
             <h3>Built for Fearless Collaboration</h3>
@@ -70,7 +70,7 @@ export default function AboutSection() {
                 <CalendarDays size={14} aria-hidden="true" />
                 <div>
                   <span className="rx-fact-key">Schedule</span>
-                  <strong>26 Nov · 9:00 AM – 5:30 PM</strong>
+                  <strong>26 Nov · {ravenxMeta.timing}</strong>
                 </div>
               </li>
               <li className="rx-fact-item">

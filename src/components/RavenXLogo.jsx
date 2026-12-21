@@ -1,12 +1,8 @@
 export default function RavenXLogo() {
   return (
-    <div className="rx-hero-logo-box">
-      <img
-        src="/images/ravenx-logo.png"
-        alt="RAVENX — Her Power. Her Code. Her Future."
-        className="rx-hero-logo-img"
-        draggable="false"
-      />
+    <div className="rx-hero-wordmark-wrap">
+      <h1 className="rx-hero-wordmark">RAVENX</h1>
+      <p className="rx-hero-subtagline">HER POWER. HER CODE. HER FUTURE.</p>
     </div>
   );
 }

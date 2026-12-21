@@ -9,7 +9,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="rx-footer" data-scene="8">
+    <footer className="rx-footer" data-scene="7">
       <div className="rx-container">
         <div className="rx-footer-legacy" data-reveal="">
           <span className="rx-eyebrow">✦ NEVERMORE · 2026 ✦</span>
@@ -33,14 +33,14 @@ export default function Footer() {
           <div className="rx-footer-col">
             <h4>Sections</h4>
             <nav className="rx-footer-links" aria-label="Footer navigation">
+              <a href="#sponsors" onClick={(e) => handleAnchor(e, "sponsors")}>
+                Sponsors
+              </a>
               <a href="#about" onClick={(e) => handleAnchor(e, "about")}>
                 Overview
               </a>
               <a href="#domains" onClick={(e) => handleAnchor(e, "domains")}>
                 Pillars &amp; Domains
-              </a>
-              <a href="#timeline" onClick={(e) => handleAnchor(e, "timeline")}>
-                Timeline
               </a>
               <a href="#winners" onClick={(e) => handleAnchor(e, "winners")}>
                 Winners
@@ -48,8 +48,8 @@ export default function Footer() {
               <a href="#standings" onClick={(e) => handleAnchor(e, "standings")}>
                 Team Scores
               </a>
-              <a href="#sponsors" onClick={(e) => handleAnchor(e, "sponsors")}>
-                Sponsors
+              <a href="#gallery" onClick={(e) => handleAnchor(e, "gallery")}>
+                Snapshots
               </a>
             </nav>
           </div>

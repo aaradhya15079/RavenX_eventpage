@@ -5,8 +5,8 @@ export const ravenxMeta = {
   pressHeadline: "RAVENX 2026: Where Women Turn Ideas into Innovation",
   date: "26 November 2026",
   preScreeningDate: "21 November 2026",
-  timing: "9:00 AM – 5:30 PM",
-  duration: "8.5 Hours",
+  timing: "9:00 AM – 6:00 PM",
+  duration: "9 Hours",
   venue: "Academic Block 11 (CSED) · Udyamee Chaupal · Aarambh",
   campus: "GLA University, Mathura",
   platform: "Unstop",
@@ -14,8 +14,6 @@ export const ravenxMeta = {
   feeNote: "₹99 / person after pre-screening",
   mainTakeaway:
     "Build with confidence, present your ideas clearly, and take your place in tech.",
-  unstopUrl:
-    "https://unstop.com/p/ravenx-2026-an-8-hour-all-girls-hackathon-her-power-her-code-her-future-hack4tech-1793644",
 };
 
 export const ravenxStats = [
@@ -43,129 +41,140 @@ export const ravenxPillars = [
   },
   {
     roman: "IV",
-    title: "Industry Backing",
-    description: "20 partners providing credits, ₹5,000 exam vouchers & internships.",
+    title: "Mentorship & Recognition",
+    description:
+      "Live panel evaluations, partner tooling credits, certificates, and trophies for standout teams.",
   },
 ];
 
 export const ravenxDomains = [
   {
     number: "01",
-    tag: "TRACK 01 · INTELLIGENCE",
+    shortLabel: "AI & ML",
     title: "AI & ML",
-    summary: "Intelligent automation & predictive models.",
-    description:
-      "Design data-driven systems, smart classifiers, and applied machine learning workflows solving real-world problems.",
     footer: "INTELLIGENCE",
+    problemStatements: [
+      {
+        code: "PS-1",
+        title: "AI-Powered Resume Screening & Job Matching System",
+        summary:
+          "Extract skills and experience via NLP to match, rank, and score candidates against job descriptions.",
+      },
+      {
+        code: "PS-2",
+        title: "AI-Based Disease Prediction & Medical Assistant",
+        summary:
+          "Predict potential diseases from patient symptoms with probability scores and an assistance chatbot.",
+      },
+      {
+        code: "PS-3",
+        title: "AskCampus: Document Q&A Chatbot",
+        summary:
+          "Answer questions from PDF, DOCX, and TXT college documents using vector retrieval and source citations.",
+      },
+      {
+        code: "PS-4",
+        title: "AI-Based Financial Fraud Detection",
+        summary:
+          "Detect suspicious transactions via anomaly detection with real-time risk scores and monitoring dashboards.",
+      },
+    ],
   },
   {
     number: "02",
-    tag: "TRACK 02 · SECURITY",
+    shortLabel: "Cybersecurity",
     title: "Cybersecurity",
-    summary: "Digital defence & vulnerability analysis.",
-    description:
-      "Build resilient security tooling and threat-detection architectures protecting systems, identity, and user data.",
     footer: "SECURITY",
+    problemStatements: [
+      {
+        code: "PS-1",
+        title: "Mini SIEM (Security Information & Event Management)",
+        summary:
+          "Centralize and analyze system logs to detect abnormal events, trigger alerts, and track incidents.",
+      },
+      {
+        code: "PS-2",
+        title: "CTF Arena: Mini Capture-The-Flag Platform",
+        summary:
+          "Host interactive web, crypto, forensics, and networking challenges with flag validation and live rankings.",
+      },
+      {
+        code: "PS-3",
+        title: "VaultX: Zero-Knowledge File Sharing",
+        summary:
+          "Enable client-side encrypted file uploads with expiring share links, access logs, and download limits.",
+      },
+      {
+        code: "PS-4",
+        title: "BugHunter Lab: Web Vulnerability Scanner",
+        summary:
+          "Scan demo apps for header, cookie, path, and injection flaws with severity-ranked reports and fixes.",
+      },
+    ],
   },
   {
     number: "03",
-    tag: "TRACK 03 · CLOUD INFRA",
+    shortLabel: "Cloud",
     title: "Cloud Computing",
-    summary: "Scalable, resilient cloud solutions.",
-    description:
-      "Architect modern cloud-native services, automated deployments, and distributed backends built for high availability.",
     footer: "CLOUD INFRA",
+    problemStatements: [
+      {
+        code: "PS-1",
+        title: "Cloud Infrastructure Monitoring & Alert System",
+        summary:
+          "Track real-time CPU, RAM, and storage metrics with threshold alerts and health dashboards.",
+      },
+      {
+        code: "PS-2",
+        title: "Smart Community Fridge & Food Redistribution Network",
+        summary:
+          "Match surplus food from donors to nearby NGOs with real-time pickup tracking and waste analytics.",
+      },
+      {
+        code: "PS-3",
+        title: "Automated CI/CD Deployment Pipeline",
+        summary:
+          "Automate repository builds, testing, Docker cloud deployments, rollbacks, and monitoring.",
+      },
+      {
+        code: "PS-4",
+        title: "DeployBot: One-Push CI/CD",
+        summary:
+          "Trigger automated build, containerization, and live redeployment on every GitHub push.",
+      },
+    ],
   },
   {
     number: "04",
-    tag: "TRACK 04 · WEB CRAFT",
+    shortLabel: "Web Dev",
     title: "Web Development",
-    summary: "Interactive full-stack web experiences.",
-    description:
-      "Craft fast, accessible full-stack digital products with thoughtful UI engineering and seamless user journeys.",
     footer: "WEB CRAFT",
-  },
-];
-
-export const blackBookChapters = [
-  {
-    chapter: "01",
-    title: "The Curious Mind",
-    mandate: "LEARN · FOUR DOMAINS",
-    body: "135 women explored AI/ML, Cybersecurity, Cloud, and Web on real-world challenges.",
-    deliverable: "Skill-building across 4 technical tracks",
-  },
-  {
-    chapter: "02",
-    title: "The Rebellious Spirit",
-    mandate: "WORK TOGETHER · 42 TEAMS",
-    body: "Teams of 2–4 collaborated from 10:00 AM kickoff through the 12:00 PM PPT submission.",
-    deliverable: "From concept to pitch deck in one flow",
-  },
-  {
-    chapter: "03",
-    title: "The Creator's Instinct",
-    mandate: "SHOW PROGRESS · 3:00 PM",
-    body: "Equipped with .xyz, Lovable & n8n credits before facing the 3:00 PM panel review.",
-    deliverable: "Live evaluations, goodies & partner demos",
-  },
-  {
-    chapter: "04",
-    title: "The Lasting Legacy",
-    mandate: "HER POWER. HER CODE.",
-    body: "Celebrated young women building confidence and claiming their place in innovation.",
-    deliverable: ravenxMeta.mainTakeaway,
-  },
-];
-
-export const ravenxTimeline = [
-  {
-    time: "9:00 AM",
-    phase: "CHECK-IN",
-    title: "Registration & Entry",
-    detail: "42 shortlisted teams checked in at CSED, Academic Block 11.",
-  },
-  {
-    time: "10:00 AM",
-    phase: "KICKOFF",
-    title: "Hackathon Begins",
-    detail: "Coding started across Udyamee Chaupal & Aarambh.",
-  },
-  {
-    time: "11:00 AM",
-    phase: "INAUGURATION",
-    title: "Lamp Lighting & Keynotes",
-    detail: "Addresses by Dr. Praveen Mittal & Dr. Shobhit Sachan.",
-  },
-  {
-    time: "12:00 PM",
-    phase: "DEADLINE",
-    title: "PPT Submission",
-    detail: "Teams locked pitch decks for panel evaluation.",
-  },
-  {
-    time: "1:00 PM",
-    phase: "BREAK",
-    title: "Refreshment Break",
-    detail: "Mid-day recharge before the afternoon sprint.",
-  },
-  {
-    time: "AFTER BREAK",
-    phase: "PARTNER",
-    title: "Campnnect Sponsor Session",
-    detail: "Live campus networking platform walkthrough.",
-  },
-  {
-    time: "3:00 PM",
-    phase: "EVALUATION",
-    title: "Goodies & Panel Judging",
-    detail: "Stickers, .xyz, Lovable & n8n credits distributed; judging began.",
-  },
-  {
-    time: "5:30 PM",
-    phase: "FINALE",
-    title: "Closing & Awards",
-    detail: "Winners crowned; panel felicitated by Dr. Shobhit Sachan.",
+    problemStatements: [
+      {
+        code: "PS-1",
+        title: "Advanced Learning Management System (LMS)",
+        summary:
+          "Build courses, video lectures, live classes, quizzes, automated grading, certificates, and reports.",
+      },
+      {
+        code: "PS-2",
+        title: "SaaS Subscription & Billing Management System",
+        summary:
+          "Manage plans, recurring billing, invoices, payment histories, and subscription revenue analytics.",
+      },
+      {
+        code: "PS-3",
+        title: "CivicPulse AI – Intelligent Civic Issue Management System",
+        summary:
+          "Report issues with images and GPS for AI classification, duplicate checks, heatmaps, and tracking.",
+      },
+      {
+        code: "PS-4",
+        title: "EventHub – Smart Event Management System",
+        summary:
+          "Centralize Hack4Tech events with team registration, QR passes, scanning, and live attendance controls.",
+      },
+    ],
   },
 ];
 
@@ -252,171 +261,123 @@ export const ravenxTeamScores = [
   { name: "SkyLine", score: 36 },
 ];
 
-export const ravenxSponsorTiers = {
-  mainSponsor: {
-    name: "Unstop",
-    logo: "/images/sponsors/unstop.png",
+export const ravenxSponsors = [
+  { id: "unstop", name: "Unstop", logo: "/images/sponsors/unstop.png", bg: "#ffffff" },
+  { id: "n8n", name: "n8n", logo: "/images/sponsors/n8n.png", bg: "#f8f8f8" },
+  { id: "lets-cook", name: "Let's Cook", logo: "/images/sponsors/lets-cook.png", bg: "#ffffff" },
+  { id: "campnnect", name: "Campnnect", logo: "/images/sponsors/campnnect.png", bg: "#fafcf9" },
+  { id: "lovable", name: "Lovable", logo: "/images/sponsors/lovable.png", bg: "#f8f8f8" },
+  { id: "xyz", name: "XYZ Domain", logo: "/images/sponsors/xyz.png", bg: "#ffffff" },
+  { id: "jetbrains", name: "JetBrains", logo: "/images/sponsors/jetbrains.png", bg: "#000000" },
+  { id: "render", name: "Render", logo: "/images/sponsors/render.png", bg: "#f6f8f9" },
+  { id: "navan-ai", name: "Navan AI", logo: "/images/sponsors/navan-ai.png", bg: "#feffff" },
+  { id: "saaragh", name: "Saaragh", logo: "/images/sponsors/saaragh.png", bg: "#ffffff" },
+  {
+    id: "master-dev",
+    name: "Master Dev",
+    logo: "/images/sponsors/master-dev.png",
+    bg: "linear-gradient(90deg, #090a0a 0%, #383b3c 100%)",
+  },
+  {
+    id: "altered-security",
+    name: "Altered Security",
+    logo: "/images/sponsors/altered-security.png",
     bg: "#ffffff",
   },
-  titleSponsor: {
-    name: "n8n",
-    logo: "/images/sponsors/n8n.png",
-    bg: "#f8f8f8",
+  {
+    id: "code-crafters",
+    name: "Code Crafters",
+    logo: "/images/sponsors/code-crafters.png",
+    bg: "#061013",
   },
-  communityPartner: {
-    name: "Let's Cook",
-    logo: "/images/sponsors/lets-cook.png",
+  { id: "scrimba", name: "Scrimba", logo: "/images/sponsors/scrimba.png", bg: "#f4f5f6" },
+  { id: "dakh", name: "Dakh Edu Solutions", logo: "/images/sponsors/dakh.png", bg: "#ededec" },
+  {
+    id: "interview-buddy",
+    name: "Interview Buddy",
+    logo: "/images/sponsors/interview-buddy.png",
     bg: "#ffffff",
   },
-  sponsors: [
-    { id: "campnnect", name: "Campnnect", logo: "/images/sponsors/campnnect.png", bg: "#fafcf9" },
-    { id: "lovable", name: "Lovable", logo: "/images/sponsors/lovable.png", bg: "#f8f8f8" },
-    { id: "xyz", name: "XYZ Domain", logo: "/images/sponsors/xyz.png", bg: "#ffffff" },
-    { id: "jetbrains", name: "JetBrains", logo: "/images/sponsors/jetbrains.png", bg: "#000000" },
-    { id: "render", name: "Render", logo: "/images/sponsors/render.png", bg: "#f6f8f9" },
-    { id: "navan-ai", name: "Navan AI", logo: "/images/sponsors/navan-ai.png", bg: "#feffff" },
-    { id: "saaragh", name: "Saaragh", logo: "/images/sponsors/saaragh.png", bg: "#ffffff" },
-    {
-      id: "master-dev",
-      name: "Master Dev",
-      logo: "/images/sponsors/master-dev.png",
-      bg: "linear-gradient(90deg, #090a0a 0%, #383b3c 100%)",
-    },
-    {
-      id: "altered-security",
-      name: "Altered Security",
-      logo: "/images/sponsors/altered-security.png",
-      bg: "#ffffff",
-    },
-    {
-      id: "code-crafters",
-      name: "Code Crafters",
-      logo: "/images/sponsors/code-crafters.png",
-      bg: "#061013",
-    },
-    { id: "scrimba", name: "Scrimba", logo: "/images/sponsors/scrimba.png", bg: "#f4f5f6" },
-    { id: "dakh", name: "Dakh Edu Solutions", logo: "/images/sponsors/dakh.png", bg: "#ededec" },
-    {
-      id: "interview-buddy",
-      name: "Interview Buddy",
-      logo: "/images/sponsors/interview-buddy.png",
-      bg: "#ffffff",
-    },
-    {
-      id: "give-my-certificate",
-      name: "Give My Certificate",
-      logo: "/images/sponsors/give-my-certificate.png",
-      bg: "#ffffff",
-    },
-    { id: "carrykaro", name: "CarryKaro", logo: "/images/sponsors/carrykaro.png", bg: "#faf6f1" },
-    {
-      id: "interview-cake",
-      name: "Interview Cake",
-      logo: "/images/sponsors/interview-cake.png",
-      bg: "#5bc0de",
-    },
-  ],
-};
+  {
+    id: "give-my-certificate",
+    name: "Give My Certificate",
+    logo: "/images/sponsors/give-my-certificate.png",
+    bg: "#ffffff",
+  },
+  { id: "carrykaro", name: "CarryKaro", logo: "/images/sponsors/carrykaro.png", bg: "#faf6f1" },
+  {
+    id: "interview-cake",
+    name: "Interview Cake",
+    logo: "/images/sponsors/interview-cake.png",
+    bg: "#5bc0de",
+  },
+];
 
 export const ravenxGalleryItems = [
   {
     id: "cohort-group",
     src: "/images/snapshots/cohort-group.jpg",
     title: "RAVENX 2026 Cohort & Organizers",
-    caption: "Participants, mentors, and organizers celebrating after the hackathon at Block 11 (CSED).",
-    tag: "COHORT",
-    category: "moments",
   },
   {
     id: "hackathon-floor",
     src: "/images/snapshots/hackathon-floor.jpg",
-    title: "135 Innovators in Action",
-    caption: "Dr. Shobhit Sachan addressing the 42 shortlisted all-female teams during the build sprint.",
-    tag: "HACKATHON FLOOR",
-    category: "moments",
+    title: "Innovators in Action",
   },
   {
     id: "inauguration-lamp",
     src: "/images/snapshots/inauguration-lamp.jpg",
     title: "Inauguration Lamp Lighting",
-    caption: "Ceremonial lamp lighting with Dr. Praveen Mittal, Dr. Shobhit Sachan & club organizers.",
-    tag: "INAUGURATION",
-    category: "moments",
   },
   {
     id: "inauguration-welcome",
     src: "/images/snapshots/inauguration-welcome.jpg",
     title: "Opening Welcome & Felicitations",
-    caption: "Club Mentor Dr. Praveen Mittal & Co-Mentor Dr. Shobhit Sachan welcoming guests.",
-    tag: "OPENING",
-    category: "moments",
   },
   {
     id: "evaluation-panel",
     src: "/images/snapshots/evaluation-panel.jpg",
     title: "Evaluation Panel in Session",
-    caption: "Judges reviewing team pitches and prototypes during the 3:00 PM evaluation round.",
-    tag: "JUDGING",
-    category: "panel",
   },
   {
     id: "felicitation-panel-1",
     src: "/images/snapshots/felicitation-panel-1.jpg",
     title: "Panel Felicitation — Trophy",
-    caption: "Dr. Shobhit Sachan felicitating an evaluation panel member with a RAVENX memento.",
-    tag: "PANEL",
-    category: "panel",
   },
   {
     id: "felicitation-panel-2",
     src: "/images/snapshots/felicitation-panel-2.jpg",
     title: "Panel Felicitation — Memento",
-    caption: "Dr. Shobhit Sachan presenting the RAVENX memento to judge Divyanshu Khandelwal.",
-    tag: "PANEL",
-    category: "panel",
   },
   {
     id: "felicitation-panel-3",
     src: "/images/snapshots/felicitation-panel-3.jpg",
     title: "Panel Certificate & Trophy",
-    caption: "Memento and Certificate of Appreciation presented at the 5:30 PM closing ceremony.",
-    tag: "PANEL",
-    category: "panel",
   },
   {
     id: "felicitation-panel-4",
     src: "/images/snapshots/felicitation-panel-4.jpg",
     title: "Guest Judge Recognition",
-    caption: "Evaluation panelist receiving a RAVENX trophy, certificate, and token of appreciation.",
-    tag: "PANEL",
-    category: "panel",
   },
   {
     id: "felicitation-gift-1",
     src: "/images/snapshots/felicitation-gift-1.jpg",
     title: "Closing Ceremony Gift Presentation",
-    caption: "Dr. Shobhit Sachan presenting appreciation gifts during the closing felicitation.",
-    tag: "CLOSING",
-    category: "panel",
   },
   {
     id: "press-clipping",
     src: "/images/ravenx-press-clipping.jpg",
     title: "Campus Press Feature",
-    caption: "Headline coverage: RAVENX 2026: Where Women Turn Ideas into Innovation.",
-    tag: "PRESS",
-    category: "press",
   },
 ];
 
 export const ravenxScenes = [
   "/images/ravenx-hero-bg.png",
+  "/images/ravenx-pillars-bg.png",
   "/images/ravenx-about-bg.png",
   "/images/ravenx-pillars-bg.png",
-  "/images/ravenx-experience-bg.png",
-  "/images/ravenx-timeline-bg.jpg",
   "/images/ravenx-hero-bg.png",
-  "/images/ravenx-pillars-bg.png",
+  "/images/ravenx-experience-bg.png",
   "/images/ravenx-about-bg.png",
   "/images/ravenx-footer-bg.jpg",
 ];

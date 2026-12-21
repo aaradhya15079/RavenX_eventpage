@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Crown, Medal, Search, Sparkles, TrendingUp, Trophy } from "lucide-react";
+import { ChevronDown, Crown, Medal, Search, Sparkles, TrendingUp, Trophy } from "lucide-react";
 import { ravenxTeamScores } from "../data/ravenxData";
 
 const RANKED_TEAMS = [...ravenxTeamScores]
@@ -40,6 +40,7 @@ const PODIUM_SLOTS = [
 
 export default function LeaderboardSection() {
   const [query, setQuery] = useState("");
+  const [showAllTeams, setShowAllTeams] = useState(false);
   const normalizedQuery = query.trim().toLowerCase();
 
   const displayedTeams = useMemo(() => {
@@ -48,15 +49,19 @@ export default function LeaderboardSection() {
         team.name.toLowerCase().includes(normalizedQuery)
       );
     }
-    return RANKED_TEAMS.slice(3);
-  }, [normalizedQuery]);
+    return showAllTeams ? RANKED_TEAMS.slice(3) : RANKED_TEAMS.slice(3, 10);
+  }, [normalizedQuery, showAllTeams]);
+
+  const remainingCount = Math.max(RANKED_TEAMS.length - 10, 0);
 
   const resultSubtitle = normalizedQuery
     ? `${displayedTeams.length} ${displayedTeams.length === 1 ? "result" : "results"} for "${query.trim()}"`
-    : "All participating teams · Sorted by score";
+    : showAllTeams
+      ? "Showing all participating teams · Sorted by score"
+      : "Top 10 shown · Expand below for remaining teams";
 
   return (
-    <section id="standings" className="rx-section rx-lb-section" data-scene="6">
+    <section id="standings" className="rx-section rx-lb-section" data-scene="5">
       <div className="rx-lb-orbs" aria-hidden="true">
         <div className="rx-lb-orb rx-lb-orb-top" />
         <div className="rx-lb-orb rx-lb-orb-bottom" />
@@ -144,25 +149,45 @@ export default function LeaderboardSection() {
               No teams matching &ldquo;{query.trim()}&rdquo;.
             </div>
           ) : (
-            <div className="rx-lb-rows">
-              {displayedTeams.map((team) => {
-                const pct = (team.score / MAX_SCORE) * 100;
-                return (
-                  <div key={team.name} className="rx-lb-row">
-                    <div
-                      className="rx-lb-row-bar"
-                      style={{ width: `${pct}%` }}
-                      aria-hidden="true"
-                    />
-                    <span className="rx-lb-row-rank">
-                      {String(team.rank).padStart(2, "0")}
+            <>
+              <div className="rx-lb-rows">
+                {displayedTeams.map((team) => {
+                  const pct = (team.score / MAX_SCORE) * 100;
+                  return (
+                    <div key={team.name} className="rx-lb-row">
+                      <div
+                        className="rx-lb-row-bar"
+                        style={{ width: `${pct}%` }}
+                        aria-hidden="true"
+                      />
+                      <span className="rx-lb-row-rank">
+                        {String(team.rank).padStart(2, "0")}
+                      </span>
+                      <span className="rx-lb-row-name">{team.name}</span>
+                      <span className="rx-lb-row-score">{team.score}</span>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {!normalizedQuery && remainingCount > 0 && (
+                <div className="rx-lb-expand-wrap">
+                  <button
+                    type="button"
+                    className={`rx-lb-expand-btn ${showAllTeams ? "is-open" : ""}`}
+                    aria-expanded={showAllTeams}
+                    onClick={() => setShowAllTeams((open) => !open)}
+                  >
+                    <span>
+                      {showAllTeams
+                        ? `Hide Other ${remainingCount} Teams`
+                        : `View Other ${remainingCount} Teams (#11 – #${RANKED_TEAMS.length})`}
                     </span>
-                    <span className="rx-lb-row-name">{team.name}</span>
-                    <span className="rx-lb-row-score">{team.score}</span>
-                  </div>
-                );
-              })}
-            </div>
+                    <ChevronDown size={16} aria-hidden="true" />
+                  </button>
+                </div>
+              )}
+            </>
           )}
         </div>
 

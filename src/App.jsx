@@ -4,12 +4,11 @@ import { initCursorTrail, initScrollReveals } from "./js/effects";
 import SceneBackdrop from "./components/SceneBackdrop";
 import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
+import SponsorsSection from "./components/SponsorsSection";
 import AboutSection from "./components/AboutSection";
 import PillarsAndDomains from "./components/PillarsAndDomains";
-import TimelineSection from "./components/TimelineSection";
 import WinnersSection from "./components/WinnersSection";
 import LeaderboardSection from "./components/LeaderboardSection";
-import SponsorsSection from "./components/SponsorsSection";
 import PressAndGallerySection from "./components/PressAndGallerySection";
 import Footer from "./components/Footer";
 
@@ -24,18 +23,6 @@ const EMBERS = [
   { left: "84%", size: 4, duration: "15s", delay: "-13s", drift: "-22px" },
   { left: "92%", size: 3, duration: "20s", delay: "-5s", drift: "18px" },
 ];
-
-function OrnamentalDivider() {
-  return (
-    <div className="rx-ornament-divider" aria-hidden="true">
-      <span className="rx-ornament-stars">
-        <span>✦</span>
-        <span>✧</span>
-        <span>✦</span>
-      </span>
-    </div>
-  );
-}
 
 export default function App() {
   useEffect(() => {
@@ -75,19 +62,11 @@ export default function App() {
 
       <main>
         <HeroSection />
-        <OrnamentalDivider />
-        <AboutSection />
-        <OrnamentalDivider />
-        <PillarsAndDomains />
-        <OrnamentalDivider />
-        <TimelineSection />
-        <OrnamentalDivider />
-        <WinnersSection />
-        <OrnamentalDivider />
-        <LeaderboardSection />
-        <OrnamentalDivider />
         <SponsorsSection />
-        <OrnamentalDivider />
+        <AboutSection />
+        <PillarsAndDomains />
+        <WinnersSection />
+        <LeaderboardSection />
         <PressAndGallerySection />
       </main>
 
