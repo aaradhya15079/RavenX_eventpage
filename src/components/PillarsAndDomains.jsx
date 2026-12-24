@@ -1,9 +1,18 @@
 import { useState } from "react";
+import { Brain, Cloud, Code2, ShieldCheck } from "lucide-react";
 import { ravenxDomains, ravenxPillars } from "../data/ravenxData";
+
+const DOMAIN_ICONS = {
+  "01": Brain,
+  "02": ShieldCheck,
+  "03": Cloud,
+  "04": Code2,
+};
 
 export default function PillarsAndDomains() {
   const [activeIndex, setActiveIndex] = useState(0);
   const domain = ravenxDomains[activeIndex];
+  const DomainIcon = DOMAIN_ICONS[domain.number] || Brain;
 
   return (
     <section id="domains" className="rx-section" data-scene="3">
@@ -43,13 +52,18 @@ export default function PillarsAndDomains() {
             </p>
           </div>
 
-          <article className="rx-ce-unified" key={domain.number}>
+          <article className="rx-ce-unified">
             <div className="rx-ce-unified-head">
-              <div className="rx-ce-unified-id">
+              <div className="rx-ce-unified-id" key={`head-${domain.number}`}>
                 <span className="rx-ce-eyebrow">
                   Track {domain.number} · {domain.footer}
                 </span>
-                <h4 className="rx-ce-unified-title">{domain.title}</h4>
+                <h4 className="rx-ce-unified-title">
+                  <span className="rx-ce-title-icon" aria-hidden="true">
+                    <DomainIcon size={18} />
+                  </span>
+                  <span>{domain.title}</span>
+                </h4>
               </div>
 
               <div className="rx-ce-switcher" role="tablist" aria-label="Switch domain">
@@ -68,9 +82,13 @@ export default function PillarsAndDomains() {
               </div>
             </div>
 
-            <div className="rx-ce-ps-matrix">
-              {domain.problemStatements.map((ps) => (
-                <div key={ps.code} className="rx-ce-ps-cell">
+            <div className="rx-ce-ps-matrix" key={`matrix-${domain.number}`}>
+              {domain.problemStatements.map((ps, idx) => (
+                <div
+                  key={ps.code}
+                  className="rx-ce-ps-cell"
+                  style={{ "--cell-delay": `${idx * 45}ms` }}
+                >
                   <div className="rx-ce-ps-head">
                     <span className="rx-ce-ps-code">{ps.code}</span>
                     <strong className="rx-ce-ps-title">{ps.title}</strong>

@@ -1,5 +1,5 @@
-import { Award, UserCheck } from "lucide-react";
-import { ravenxLeadership, ravenxWinners } from "../data/ravenxData";
+import { Award } from "lucide-react";
+import { ravenxWinners } from "../data/ravenxData";
 
 const TIER_KEYS = ["gold", "silver", "bronze"];
 
@@ -8,7 +8,7 @@ export default function WinnersSection() {
     <section id="winners" className="rx-section" data-scene="4">
       <div className="rx-container">
         <div className="rx-section-head" data-reveal="">
-          <span className="rx-eyebrow">✦ CHAPTER 03 · CHAMPIONS&apos; HALL ✦</span>
+          <span className="rx-eyebrow">✦ CHAPTER 04 · CHAMPIONS&apos; HALL ✦</span>
           <h2 className="rx-title">
             RAVENX 2026 <span>Winners</span>
           </h2>
@@ -53,36 +53,6 @@ export default function WinnersSection() {
               </article>
             );
           })}
-        </div>
-
-        <div className="rx-leadership-grid">
-          <div className="rx-leadership-box" data-reveal="">
-            <h4>Club Mentors</h4>
-            <div className="rx-mentor-list">
-              {ravenxLeadership.mentors.map((mentor) => (
-                <div key={mentor.name} className="rx-mentor-item">
-                  <strong>{mentor.name}</strong>
-                  <span>{mentor.role}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div
-            className="rx-leadership-box"
-            data-reveal=""
-            style={{ "--reveal-delay": "80ms" }}
-          >
-            <h4>Evaluation Panel</h4>
-            <div className="rx-judge-pills">
-              {ravenxLeadership.judges.map((judge) => (
-                <span key={judge} className="rx-judge-pill">
-                  <UserCheck size={15} aria-hidden="true" />
-                  {judge}
-                </span>
-              ))}
-            </div>
-          </div>
         </div>
       </div>
     </section>

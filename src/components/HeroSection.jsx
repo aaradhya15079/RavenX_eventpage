@@ -12,7 +12,7 @@ export default function HeroSection() {
           <span>POWERED BY</span>
           <span className="rx-hero-unstop-badge">
             <img
-              src="/images/sponsors/unstop.png"
+              src="/images/sponsors/unstop.jpg"
               alt="Unstop"
               className="rx-hero-unstop-logo"
               draggable="false"

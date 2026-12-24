@@ -6,7 +6,7 @@ export default function PressAndGallerySection() {
     <section id="gallery" className="rx-section" data-scene="6">
       <div className="rx-container">
         <div className="rx-section-head" data-reveal="">
-          <span className="rx-eyebrow">✦ CHAPTER 04 · SNAPSHOTS &amp; PRESS ✦</span>
+          <span className="rx-eyebrow">✦ CHAPTER 05 · SNAPSHOTS &amp; PRESS ✦</span>
           <h2 className="rx-title">
             Event <span>Snapshots</span>
           </h2>
@@ -31,7 +31,7 @@ export default function PressAndGallerySection() {
             </span>
             <h3>&ldquo;{ravenxMeta.pressHeadline}&rdquo;</h3>
             <p>
-              Featuring Campnnect&apos;s session, .xyz &amp; Lovable credits, and winners
+              Featuring Campnect&apos;s session, .xyz &amp; Lovable credits, and winners
               Skyline, Masala Dosa &amp; Women in Black (WIB).
             </p>
           </div>
@@ -41,7 +41,12 @@ export default function PressAndGallerySection() {
           {ravenxGalleryItems.map((item) => (
             <figure key={item.id} className="rx-gallery-card">
               <div className="rx-gallery-thumb">
-                <img src={item.src} alt={item.title} decoding="async" />
+                <img
+                  src={item.src}
+                  alt={item.title}
+                  decoding="async"
+                  style={item.position ? { objectPosition: item.position } : undefined}
+                />
               </div>
             </figure>
           ))}

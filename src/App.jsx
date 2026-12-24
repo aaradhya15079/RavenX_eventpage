@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { ArrowLeft } from "lucide-react";
 import { initSmoothScroll } from "./js/smoothScroll";
 import { initCursorTrail, initScrollReveals } from "./js/effects";
 import SceneBackdrop from "./components/SceneBackdrop";
@@ -7,6 +8,7 @@ import HeroSection from "./components/HeroSection";
 import SponsorsSection from "./components/SponsorsSection";
 import AboutSection from "./components/AboutSection";
 import PillarsAndDomains from "./components/PillarsAndDomains";
+import EvaluationPanelSection from "./components/EvaluationPanelSection";
 import WinnersSection from "./components/WinnersSection";
 import LeaderboardSection from "./components/LeaderboardSection";
 import PressAndGallerySection from "./components/PressAndGallerySection";
@@ -65,12 +67,22 @@ export default function App() {
         <SponsorsSection />
         <AboutSection />
         <PillarsAndDomains />
+        <EvaluationPanelSection />
         <WinnersSection />
         <LeaderboardSection />
         <PressAndGallerySection />
       </main>
 
       <Footer />
+
+      <a
+        href="https://www.hack4techglau.tech/"
+        className="rx-back-home-fab"
+        aria-label="Back to Hack4Tech"
+      >
+        <ArrowLeft size={14} aria-hidden="true" />
+        <span>Back to Hack4Tech</span>
+      </a>
     </div>
   );
 }

@@ -209,11 +209,12 @@ export const ravenxWinners = [
 ];
 
 export const ravenxLeadership = {
-  mentors: [
-    { name: "Dr. Praveen Mittal", role: "Mentor · Hack4Tech Club" },
-    { name: "Dr. Shobhit Sachan", role: "Co-Mentor · Hack4Tech Club" },
+  judges: [
+    { name: "Pallavi Sharma", photo: "/images/judges/pallavi.jpg" },
+    { name: "Rakhi Singh", photo: "/images/judges/rakhi-singh.jpg" },
+    { name: "Rohini Raina", photo: "/images/judges/rohini-raina.jpg" },
+    { name: "Divyanshu Khandelwal", photo: "/images/judges/divyanshu-khandelwal.jpg" },
   ],
-  judges: ["Palvi Sharma", "Rohini Raina", "Divyanshu Khandelwal", "Rakhi Singh"],
 };
 
 export const ravenxTeamScores = [
@@ -262,53 +263,49 @@ export const ravenxTeamScores = [
 ];
 
 export const ravenxSponsors = [
-  { id: "unstop", name: "Unstop", logo: "/images/sponsors/unstop.png", bg: "#ffffff" },
-  { id: "n8n", name: "n8n", logo: "/images/sponsors/n8n.png", bg: "#f8f8f8" },
-  { id: "lets-cook", name: "Let's Cook", logo: "/images/sponsors/lets-cook.png", bg: "#ffffff" },
-  { id: "campnnect", name: "Campnnect", logo: "/images/sponsors/campnnect.png", bg: "#fafcf9" },
-  { id: "lovable", name: "Lovable", logo: "/images/sponsors/lovable.png", bg: "#f8f8f8" },
-  { id: "xyz", name: "XYZ Domain", logo: "/images/sponsors/xyz.png", bg: "#ffffff" },
-  { id: "jetbrains", name: "JetBrains", logo: "/images/sponsors/jetbrains.png", bg: "#000000" },
-  { id: "render", name: "Render", logo: "/images/sponsors/render.png", bg: "#f6f8f9" },
-  { id: "navan-ai", name: "Navan AI", logo: "/images/sponsors/navan-ai.png", bg: "#feffff" },
-  { id: "saaragh", name: "Saaragh", logo: "/images/sponsors/saaragh.png", bg: "#ffffff" },
-  {
-    id: "master-dev",
-    name: "Master Dev",
-    logo: "/images/sponsors/master-dev.png",
-    bg: "linear-gradient(90deg, #090a0a 0%, #383b3c 100%)",
-  },
+  { id: "unstop", name: "Unstop", logo: "/images/sponsors/unstop.jpg", bg: "#ffffff" },
+  { id: "n8n", name: "n8n", logo: "/images/sponsors/n8n.jpg", bg: "#f7f7f7" },
+  { id: "lets-cook", name: "Let's Cook", logo: "/images/sponsors/lets-cook.jpg", bg: "#ffffff" },
+  { id: "campnect", name: "Campnect", logo: "/images/sponsors/campnect.jpg", bg: "#ffffff" },
+  { id: "lovable", name: "Lovable", logo: "/images/sponsors/lovable.jpg", bg: "#f7f7f7" },
+  { id: "xyz", name: "XYZ Domain", logo: "/images/sponsors/xyz.jpg", bg: "#ffffff" },
+  { id: "jetbrains", name: "JetBrains", logo: "/images/sponsors/jetbrains.jpg", bg: "#f7f7f7" },
+  { id: "render", name: "Render", logo: "/images/sponsors/render.jpg", bg: "#f7f7f7" },
+  { id: "navan-ai", name: "Navan AI", logo: "/images/sponsors/navan-ai.jpg", bg: "#ffffff" },
+  { id: "saaragh", name: "Saaragh", logo: "/images/sponsors/saaragh.jpg", bg: "#ffffff" },
+  { id: "master-dev", name: "Master Dev", logo: "/images/sponsors/master-dev.jpg", bg: "#f7f7f7" },
   {
     id: "altered-security",
     name: "Altered Security",
-    logo: "/images/sponsors/altered-security.png",
-    bg: "#ffffff",
+    logo: "/images/sponsors/altered-security.jpg",
+    bg: "#f7f7f7",
   },
   {
     id: "code-crafters",
     name: "Code Crafters",
-    logo: "/images/sponsors/code-crafters.png",
-    bg: "#061013",
+    logo: "/images/sponsors/code-crafters.jpg",
+    bg: "#ffffff",
   },
-  { id: "scrimba", name: "Scrimba", logo: "/images/sponsors/scrimba.png", bg: "#f4f5f6" },
-  { id: "dakh", name: "Dakh Edu Solutions", logo: "/images/sponsors/dakh.png", bg: "#ededec" },
+  { id: "sybgen", name: "SYBGEN", logo: "/images/sponsors/sybgen.jpg", bg: "#f7f7f7" },
+  { id: "scrimba", name: "Scrimba", logo: "/images/sponsors/scrimba.jpg", bg: "#f7f7f7" },
+  { id: "dakh", name: "Dakh Edu Solutions", logo: "/images/sponsors/dakh.jpg", bg: "#f7f7f7" },
   {
     id: "interview-buddy",
     name: "Interview Buddy",
-    logo: "/images/sponsors/interview-buddy.png",
+    logo: "/images/sponsors/interview-buddy.jpg",
     bg: "#ffffff",
   },
   {
     id: "give-my-certificate",
     name: "Give My Certificate",
-    logo: "/images/sponsors/give-my-certificate.png",
+    logo: "/images/sponsors/give-my-certificate.jpg",
     bg: "#ffffff",
   },
-  { id: "carrykaro", name: "CarryKaro", logo: "/images/sponsors/carrykaro.png", bg: "#faf6f1" },
+  { id: "carrykaro", name: "CarryKaro", logo: "/images/sponsors/carrykaro.jpg", bg: "#ffffff" },
   {
     id: "interview-cake",
     name: "Interview Cake",
-    logo: "/images/sponsors/interview-cake.png",
+    logo: "/images/sponsors/interview-cake.jpg",
     bg: "#5bc0de",
   },
 ];
@@ -330,14 +327,34 @@ export const ravenxGalleryItems = [
     title: "Inauguration Lamp Lighting",
   },
   {
-    id: "inauguration-welcome",
-    src: "/images/snapshots/inauguration-welcome.jpg",
-    title: "Opening Welcome & Felicitations",
+    id: "podium-address",
+    src: "/images/snapshots/podium-address.jpg",
+    title: "Podium Address",
+    position: "center 22%",
+  },
+  {
+    id: "keynote-address",
+    src: "/images/snapshots/keynote-address.jpg",
+    title: "Keynote Address at the Podium",
+    position: "center 20%",
+  },
+  {
+    id: "team-coding",
+    src: "/images/snapshots/team-coding.jpg",
+    title: "Participants Building Prototypes",
+    position: "center 35%",
+  },
+  {
+    id: "participants-hall",
+    src: "/images/snapshots/participants-hall.jpg",
+    title: "Participants Building Across Teams",
+    position: "center 40%",
   },
   {
     id: "evaluation-panel",
     src: "/images/snapshots/evaluation-panel.jpg",
     title: "Evaluation Panel in Session",
+    position: "center 22%",
   },
   {
     id: "felicitation-panel-1",
@@ -358,16 +375,6 @@ export const ravenxGalleryItems = [
     id: "felicitation-panel-4",
     src: "/images/snapshots/felicitation-panel-4.jpg",
     title: "Guest Judge Recognition",
-  },
-  {
-    id: "felicitation-gift-1",
-    src: "/images/snapshots/felicitation-gift-1.jpg",
-    title: "Closing Ceremony Gift Presentation",
-  },
-  {
-    id: "press-clipping",
-    src: "/images/ravenx-press-clipping.jpg",
-    title: "Campus Press Feature",
   },
 ];
 
