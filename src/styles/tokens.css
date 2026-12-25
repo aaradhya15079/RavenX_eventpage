@@ -5,11 +5,6 @@
 :root {
   /* Core Surfaces */
   --rx-obsidian: #07050c;
-  --rx-night: #0d0916;
-  --rx-plum: #150e23;
-  --rx-card: rgba(18, 13, 29, 0.84);
-  --rx-card-solid: #130e20;
-  --rx-card-hover: rgba(29, 20, 46, 0.92);
 
   /* Text Hierarchy */
   --rx-ivory: #f6f0ff;
@@ -19,10 +14,8 @@
 
   /* Wednesday Amethyst & Moonlight Accents */
   --rx-amethyst: #c084fc;
-  --rx-violet: #9333ea;
   --rx-orchid: #e2b8ff;
   --rx-moonlight: #f2e8ff;
-  --rx-gold-subtle: #e2c896;
 
   /* Borders & Glows */
   --rx-border: rgba(196, 152, 255, 0.18);
@@ -31,7 +24,6 @@
   --rx-glow-hover: 0 22px 54px rgba(0, 0, 0, 0.58), 0 0 34px rgba(192, 132, 252, 0.28);
 
   /* Typography */
-  --rx-font-display: "Cinzel Decorative", "Cormorant Garamond", Georgia, serif;
   --rx-font-serif: "Cormorant Garamond", Georgia, serif;
   --rx-font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --rx-font-mono: "JetBrains Mono", ui-monospace, monospace;

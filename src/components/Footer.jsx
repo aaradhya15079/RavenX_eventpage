@@ -1,86 +1,177 @@
-import { ArrowUp, Mail, MapPin } from "lucide-react";
+import { ArrowLeft, ArrowUp, Mail, MapPin } from "lucide-react";
 import { ravenxMeta } from "../data/ravenxData";
 import { scrollToTarget } from "../js/smoothScroll";
 
-export default function Footer() {
-  const handleAnchor = (event, id) => {
-    event.preventDefault();
-    scrollToTarget(id, -96);
-  };
-
+function LinkedInIcon() {
   return (
-    <footer className="rx-footer" data-scene="7">
-      <div className="rx-container">
-        <div className="rx-footer-legacy" data-reveal="">
-          <span className="rx-eyebrow">✦ NEVERMORE · 2026 ✦</span>
-          <h2>
-            THE LEGACY IS <span>RAVENX.</span>
-          </h2>
-          <p>{ravenxMeta.mainTakeaway}</p>
-        </div>
+    <svg
+      width="14"
+      height="14"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+      <rect width="4" height="12" x="2" y="9" />
+      <circle cx="4" cy="4" r="2" />
+    </svg>
+  );
+}
 
-        <div className="rx-footer-card">
-          <div className="rx-footer-col">
-            <div className="rx-footer-brand">
-              <img src="/images/h4t-logo.png" alt="Hack4Tech Logo" />
-              <span>Hack4Tech · GLA University</span>
+function InstagramIcon() {
+  return (
+    <svg
+      width="14"
+      height="14"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </svg>
+  );
+}
+
+export default function Footer() {
+  return (
+    <>
+      <section className="rx-footer" data-scene="7" aria-label="RavenX legacy">
+        <div className="rx-container">
+          <div className="rx-footer-legacy" data-reveal="">
+            <h2>
+              THE LEGACY IS <span>RAVENX.</span>
+            </h2>
+            <p>{ravenxMeta.mainTakeaway}</p>
+            <div className="rx-footer-legacy-actions">
+              <a
+                href="https://www.hack4techglau.tech/events"
+                className="rx-btn-return-events"
+              >
+                <ArrowLeft size={16} aria-hidden="true" />
+                <span>Return to All Events</span>
+              </a>
             </div>
-            <p style={{ margin: 0, color: "var(--rx-silver)", fontSize: "0.86rem" }}>
-              Empowering women technologists through real-world building and mentorship.
-            </p>
           </div>
+        </div>
+      </section>
 
-          <div className="rx-footer-col">
-            <h4>Sections</h4>
-            <nav className="rx-footer-links" aria-label="Footer navigation">
-              <a href="#sponsors" onClick={(e) => handleAnchor(e, "sponsors")}>
-                Sponsors
+      <footer className="h4t-footer">
+        <div className="h4t-footer-container">
+          <div className="h4t-footer-grid">
+            <div className="h4t-footer-brand">
+              <a
+                href="https://www.hack4techglau.tech/"
+                aria-label="Hack4Tech Home"
+                className="h4t-footer-logo-link"
+              >
+                <img src="/images/h4t-logo.webp" alt="Hack4Tech Logo" />
               </a>
-              <a href="#about" onClick={(e) => handleAnchor(e, "about")}>
-                Overview
-              </a>
-              <a href="#domains" onClick={(e) => handleAnchor(e, "domains")}>
-                Pillars &amp; Domains
-              </a>
-              <a href="#winners" onClick={(e) => handleAnchor(e, "winners")}>
-                Winners
-              </a>
-              <a href="#standings" onClick={(e) => handleAnchor(e, "standings")}>
-                Team Scores
-              </a>
-              <a href="#gallery" onClick={(e) => handleAnchor(e, "gallery")}>
-                Snapshots
-              </a>
-            </nav>
-          </div>
+              <p className="h4t-footer-description">
+                A student-led technical community at GLA University empowering students
+                with industry-level skills.
+              </p>
+              <div className="h4t-footer-affiliation">
+                <span className="h4t-footer-affiliation-dot" aria-hidden="true" />
+                <span>GLA University · Mathura, UP</span>
+              </div>
+            </div>
 
-          <div className="rx-footer-col">
-            <h4>Contact &amp; Venue</h4>
-            <div className="rx-footer-contact">
-              <a href="mailto:hack4tech@gla.ac.in" className="rx-footer-contact-row">
-                <Mail size={15} aria-hidden="true" />
-                <span>hack4tech@gla.ac.in</span>
-              </a>
-              <span className="rx-footer-contact-row">
-                <MapPin size={15} aria-hidden="true" />
-                <span>Block 11 (CSED), GLA University, Mathura</span>
-              </span>
+            <div className="h4t-footer-col">
+              <h4>Quick Links</h4>
+              <ul className="h4t-footer-links">
+                <li>
+                  <a href="https://www.hack4techglau.tech/about">About</a>
+                </li>
+                <li>
+                  <a href="https://www.hack4techglau.tech/team">Our Team</a>
+                </li>
+                <li>
+                  <a href="https://www.hack4techglau.tech/events">Events</a>
+                </li>
+                <li>
+                  <a href="https://www.hack4techglau.tech/contact">Contact</a>
+                </li>
+              </ul>
+            </div>
+
+            <div className="h4t-footer-col">
+              <h4>Contact &amp; Connect</h4>
+              <div className="h4t-footer-contact-list">
+                <div className="h4t-footer-contact-item">
+                  <span
+                    className="h4t-footer-icon-circle is-location"
+                    aria-hidden="true"
+                  >
+                    <MapPin size={14} />
+                  </span>
+                  <span>GLA University, Mathura</span>
+                </div>
+                <a
+                  href="mailto:hack4tech@gla.ac.in"
+                  className="h4t-footer-contact-item is-link"
+                >
+                  <span className="h4t-footer-icon-circle is-mail" aria-hidden="true">
+                    <Mail size={14} />
+                  </span>
+                  <span>hack4tech@gla.ac.in</span>
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/hack4tech-glau/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="h4t-footer-contact-item is-link"
+                >
+                  <span
+                    className="h4t-footer-icon-circle is-linkedin"
+                    aria-hidden="true"
+                  >
+                    <LinkedInIcon />
+                  </span>
+                  <span>LinkedIn</span>
+                </a>
+                <a
+                  href="https://www.instagram.com/hack4tech.glau/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="h4t-footer-contact-item is-link"
+                >
+                  <span
+                    className="h4t-footer-icon-circle is-instagram"
+                    aria-hidden="true"
+                  >
+                    <InstagramIcon />
+                  </span>
+                  <span>Instagram (@hack4tech.glau)</span>
+                </a>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div className="rx-footer-bottom">
-          <span>© 2026 Hack4Tech Club · GLA University · RAVENX</span>
-          <button
-            type="button"
-            className="rx-back-top"
-            onClick={() => scrollToTarget("top")}
-          >
-            <span>Back to Top</span>
-            <ArrowUp size={14} aria-hidden="true" />
-          </button>
+          <div className="h4t-footer-bottom">
+            <span className="h4t-footer-copy">
+              © 2026 Hack4Tech · GLA University. All rights reserved.
+            </span>
+            <button
+              type="button"
+              className="h4t-footer-back-to-top"
+              onClick={() => scrollToTarget("top")}
+            >
+              <span>Back to top</span>
+              <ArrowUp size={13} aria-hidden="true" />
+            </button>
+          </div>
         </div>
-      </div>
-    </footer>
+      </footer>
+    </>
   );
 }

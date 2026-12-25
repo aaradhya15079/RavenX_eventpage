@@ -44,11 +44,11 @@ export default function PillarsAndDomains() {
 
         <div className="rx-ce-section" data-reveal="">
           <div className="rx-ce-header">
-            <h3 className="rx-ce-heading">Competition Domains</h3>
-            <p className="rx-ce-meta">
-              <span className="rx-ce-meta-accent">4 Domains</span>
-              <span className="rx-ce-meta-dot" aria-hidden="true">·</span>
-              <span>4 PS Each</span>
+            <h3 className="rx-ce-heading">
+              Competition <span>Domains</span>
+            </h3>
+            <p className="rx-ce-sub">
+              Pick a track to explore its problem statements.
             </p>
           </div>
 

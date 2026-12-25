@@ -210,9 +210,9 @@ export const ravenxWinners = [
 
 export const ravenxLeadership = {
   judges: [
-    { name: "Pallavi Sharma", photo: "/images/judges/pallavi.jpg" },
+    { name: "Dr. Pallavi Sharma", photo: "/images/judges/pallavi.jpg" },
     { name: "Rakhi Singh", photo: "/images/judges/rakhi-singh.jpg" },
-    { name: "Rohini Raina", photo: "/images/judges/rohini-raina.jpg" },
+    { name: "Dr. Rohini Raina", photo: "/images/judges/rohini-raina.jpg" },
     { name: "Divyanshu Khandelwal", photo: "/images/judges/divyanshu-khandelwal.jpg" },
   ],
 };
